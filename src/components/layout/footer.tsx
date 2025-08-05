@@ -45,7 +45,7 @@ export function Footer() {
             <h3 className="font-semibold tracking-wider text-foreground">Contact Us</h3>
             <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
               <li>+92 348 0267411</li>
-              <li>muneer@gmail.com </li>
+              <li>aljabalwater6@gmail.com </li>
               <li>AL JABAL WATER , KARACHI</li>
             </ul>
           </div>

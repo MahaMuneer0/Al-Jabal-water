@@ -69,7 +69,7 @@ export default function Home() {
           <h1 className="text-4xl md:text-7xl font-bold tracking-tight text-white drop-shadow-lg font-headline">AL JABAL WATER</h1>
           <p className="mt-4 text-lg md:text-2xl max-w-2xl mx-auto">Think Pure , Drink Pure</p>
           <Button asChild size="lg" className="mt-8 bg-primary hover:bg-primary/90 text-primary-foreground">
-            <Link href="https://wa.me/1234567890?text=I'd%20like%20to%20place%20an%20order" target="_blank">Order Now</Link>
+            <Link href={url} target="_blank">Order Now</Link>
           </Button>
         </div>
       </section>
@@ -134,7 +134,7 @@ export default function Home() {
               <Card key={testimonial.name} className="flex flex-col">
                 <CardContent className="pt-6 flex-grow">
                   <div className="flex text-accent mb-2">
-                    {[...Array(5)].map((_, i) => <Star key={i} className="w-5 h-5 fill-current" />)}
+                    {[...Array(5)].map((_, i) => <Star key={i} className="w-5 h-5 fill-yellow-400" />)}
                   </div>
                   <p className="text-muted-foreground italic">{testimonial.text}</p>
                 </CardContent>
